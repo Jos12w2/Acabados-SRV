@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+    </div>
+    <h1>Acabados S.R.V</h1>
+    <h1>Brindando una experiencia calida y Responsable</h1>
+  </header>
+
+<!-- 🔹 ABOUT SECTION -->
+<div class="section-container about-container">
+  <section id="about">
+    <div class="about-content">
+      <!-- Logo -->
+      <div class="about-image">
+        <img src="img/logo.png" alt="Logo de Acabados S.R.V" />
+      </div>
+
+      <!-- Texto -->
+      <div class="about-text">
+        <h2>¿Quiénes Somos?</h2>
+        <p>
+          En <strong>Acabados S.R.V</strong> nos especializamos en brindar soluciones 
+          de construcción, remodelación y acabados con un compromiso constante hacia 
+          la calidad, responsabilidad y satisfacción del cliente.
+        </p>
+      </div>
+
+      <!-- Video -->
+      <div class="about-video">
+        <video id="aboutVideo" src="img/m2.mp4" autoplay muted loop playsinline></video>
+        <button id="soundToggle" class="sound-btn" aria-label="Activar sonido">🔈</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+
+<!-- 🔹 SERVICES SECTION -->
+<div class="section-container services-container">
+  <section id="services">
+    <h2>Mis Servicios</h2>
+
+    <div class="service-cards">
+      <!-- Tarjeta 1 -->
+      <div class="service-card" style="background-image: url('img/img7.jpg');">
+        <div class="overlay"></div>
+        <div class="service-content">
+          <h3>Acabados Generales</h3>
+          <p>
+            Ofrecemos servicios de alta calidad en acabados interiores y exteriores, 
+            garantizando durabilidad, estética y precisión en cada detalle.
+          </p>
+          <a href="galeria.html" class="service-btn">Ver galería</a>
+        </div>
+      </div>
+
+      <!-- Tarjeta 2 -->
+      <div class="service-card" style="background-image: url('img/img13.jpg');">
+        <div class="overlay"></div>
+        <div class="service-content">
+          <h3>Obra Gris</h3>
+          <p>
+            Nos especializamos en la construcción de estructuras sólidas, resistentes y seguras.
+          </p>
+          <a href="galeria1.html" class="service-btn">Ver galería</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+ <!-- 🔹 CONTACT SECTION -->
+<div class="section-container contact-container" id="contact">
+  <h2>Contacto</h2>
+
+  <div class="contact-content">
+    <!-- 🟢 Logo circular -->
+    <div class="contact-logo">
+      <img src="img/logo.png" alt="Logo de la empresa">
+    </div>
+
+    <!-- 🟡 Datos de contacto -->
+    <div class="contact-info">
+      <p>¿Tienes dudas o deseas una cotización? Contáctanos por los siguientes medios:</p>
+
+      <div class="contact-buttons">
+        <a href="https://wa.me/50768503326" target="_blank" class="social-item whatsapp">
+          <img src="img/What.png" alt="WhatsApp">
+          <span>WhatsApp</span>
+        </a>
+
+        <a href="mailto:sixtorodriguev@gmail.com" class="social-item gmail">
+          <img src="img/gmail.png" alt="Gmail">
+          <span>Email</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="img/logo.png" alt="Logo Acabados S.R.V" />
+      <h3>Acabados S.R.V</h3>
+    </div>
+
+    <div class="footer-info">
+      <p>Construyendo con calidad, compromiso y responsabilidad.</p>
+      <p>&copy; 2025 Acabados S.R.V. Todos los derechos reservados.</p>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://wa.me/50768503326" target="_blank" class="social-item">
+        <img src="img/What.png" alt="WhatsApp">
+        <span>WhatsApp</span>
+      </a>
+
+      <a href="mailto:sixtorodriguev@gmail.com" class="social-item">
+        <img src="img/gmail.png" alt="Gmail">
+        <span>Email</span>
+      </a>
+
+      <a href="tel:+50768503326" class="social-item">
+        <img src="img/tel.png" alt="Teléfono">
+        <span>Teléfono</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const video = document.getElementById("aboutVideo");
+    const soundBtn = document.getElementById("soundToggle");
+
+    // Forzar intento de reproducción (por políticas del navegador)
+    video.play().catch(() => {
+      console.log("El navegador bloqueó la reproducción automática.");
+    });
+
+    soundBtn.addEventListener("click", () => {
+      video.muted = !video.muted;
+      soundBtn.textContent = video.muted ? "🔈" : "🔊";
+    });
+  });
+</script>
+
+
+</body>
+</html>
